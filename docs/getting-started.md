@@ -1,5 +1,11 @@
 # Getting Started
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** the modules and the quick start are in [Session API](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html).
+    - **What changed:** the [dependencies](migration.md#dependencies) in the migration guide.
+
 ## Requirements
 
 - Java 17+

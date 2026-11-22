@@ -1,5 +1,11 @@
 # Event Filtering
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [Event Filtering](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/event-filter.html).
+    - **What changed:** [text search moved out of `EventFilter`](../migration.md#breaking-text-search-moved-out-of-eventfilter) in the migration guide.
+
 `EventFilter` controls which events are returned by `SessionService.getEvents()`. All
 non-null conditions must match for an event to be included.
 

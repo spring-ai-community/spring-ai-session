@@ -1,5 +1,11 @@
 # Recall Storage
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [Recall](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/recall.html).
+    - **What changed:** [the recall tools](../migration.md#breaking-the-recall-tools) in the migration guide.
+
 `SessionEventTools` implements the MemGPT *Recall Storage* pattern: the full verbatim
 event log stays searchable by keyword, even after compaction has pruned older events from
 the active context window, so the agent can surface any prior exchange on demand.

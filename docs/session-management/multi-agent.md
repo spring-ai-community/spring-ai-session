@@ -1,5 +1,11 @@
 # Multi-Agent
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** there is no page on this topic. A session per sub-agent works as before, and the agent's name, version and model are session metadata. See [Session](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/concepts.html#session-concepts-session).
+    - **What changed:** [a session has no user id](../migration.md#breaking-a-session-has-no-user-id) in the migration guide.
+
 Agents work together in one of two ways, and each maps to a different use of sessions:
 
 | How the agents work together | Use | Why |

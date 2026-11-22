@@ -3,7 +3,7 @@
 !!! warning "This project moved into Spring AI"
     The session is part of Spring AI since 2.1.0, and this project's repository will be archived on December 1, 2026.
 
-    - **New applications:** use the [session in Spring AI](https://docs.spring.io/spring-ai/reference/api/session.html).
+    - **New applications:** use the [session in Spring AI](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html).
     - **Applications on 0.10.0:** follow the [migration guide](migration.md#moving-to-spring-ai-21).
     - **Features Spring AI does not have:** turn status, tool confirmation that survives a restart, and more session stores are in [spring-ai-session-extensions](https://github.com/spring-ai-community/spring-ai-session-extensions).
 

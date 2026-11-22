@@ -1,5 +1,12 @@
 # ChatClient Integration
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [ChatClient Integration](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/chat-client.html).
+    - **What changed:** [two advisors instead of one](../migration.md#breaking-two-advisors-instead-of-one) in the migration guide.
+    - **In the session extensions:** [Turns in the ChatClient](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/turn/chat-client/) adds turn status, a stop from any instance and tool confirmation that survives a restart. Spring AI does not have these.
+
 `SessionMemoryAdvisor` is the primary integration point between Spring AI Session and a
 `ChatClient`. It wires session management into the ChatClient pipeline transparently —
 no manual history loading or appending required in application code.

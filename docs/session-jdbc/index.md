@@ -1,5 +1,12 @@
 # Session JDBC — Overview & Setup
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [JDBC Repository](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/stores/session-jdbc.html).
+    - **What changed:** [a new schema](../migration.md#jdbc-a-new-schema) in the migration guide. It also shows how to copy the old data.
+    - **In the session extensions:** more session stores, starting with [Kafka](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/session-repositories/kafka/).
+
 `spring-ai-session-jdbc` provides a JDBC-backed implementation of `SessionRepository`
 that stores session data in two relational tables. It supports PostgreSQL, MySQL, MariaDB,
 and H2 out of the box.

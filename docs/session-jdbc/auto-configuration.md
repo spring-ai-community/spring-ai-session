@@ -1,5 +1,11 @@
 # Auto-configuration
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [Auto-configuration](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/stores/session-jdbc.html#_auto_configuration), on the JDBC Repository page.
+    - **What changed:** the [configuration](../migration.md#configuration) in the migration guide.
+
 `spring-ai-autoconfigure-session-jdbc` is a Spring Boot auto-configuration that creates a
 `JdbcSessionRepository` bean automatically when a single `DataSource` bean (or a
 `@Primary` one) is present. It depends on `spring-ai-autoconfigure-session`, which creates

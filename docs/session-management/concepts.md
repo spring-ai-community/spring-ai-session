@@ -1,5 +1,12 @@
 # Session Concepts
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [Session Concepts](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/concepts.html).
+    - **What changed:** [a session has no user id](../migration.md#breaking-a-session-has-no-user-id) in the migration guide.
+    - **In the session extensions:** [Turn Status](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/turn/turn-status/) records whether a turn runs and why the last one ended. Spring AI does not have this.
+
 Spring AI Session introduces four closely related concepts that together describe how a
 conversation is stored, structured, and managed over time.
 

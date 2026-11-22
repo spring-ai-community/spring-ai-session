@@ -1,5 +1,11 @@
 # How Compaction Works
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [How a pass is recorded](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/compaction.html#session-compaction-boundary), on the Compaction page.
+    - **What changed:** [compaction appends a boundary, it does not archive](../migration.md#breaking-compaction-appends-a-boundary-it-does-not-archive) in the migration guide.
+
 This page explains what happens when a compaction pass runs, with diagrams and worked
 examples. For choosing and configuring triggers and strategies, see
 [Context Compaction](compaction.md).

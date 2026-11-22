@@ -1,5 +1,11 @@
 # System Messages
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [System Messages](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/system-messages.html).
+    - **What changed:** the [migration guide](../migration.md#moving-to-spring-ai-21).
+
 A system message tells the model *how to behave*: its persona, rules, output format.
 This page explains why Spring AI Session treats system messages as **configuration**
 rather than as part of the conversation, and which part of the work belongs to whom:

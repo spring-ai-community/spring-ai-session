@@ -1,5 +1,11 @@
 # Cross-Session Recall
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** `CrossSessionRecallTools` and the `cross_session_search` tool are removed, with no replacement. [Recall](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/recall.html) searches one session.
+    - **What changed:** [the recall tools](../migration.md#breaking-the-recall-tools) in the migration guide.
+
 `CrossSessionRecallTools` searches **every session belonging to one user**, not just the
 session the current request is scoped to. It exists for background/maintenance agents —
 the motivating case is a memory-consolidation agent that periodically mines a user's full

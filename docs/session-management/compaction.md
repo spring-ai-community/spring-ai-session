@@ -1,5 +1,11 @@
 # Context Compaction
 
+!!! warning "This project moved into Spring AI"
+    This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.
+
+    - **In Spring AI 2.1:** [Compaction](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/compaction.html).
+    - **What changed:** [one compaction strategy with a window](../migration.md#breaking-one-compaction-strategy-with-a-window) in the migration guide.
+
 As conversations grow, they eventually exceed the model's context window. Compaction
 reduces the session's event history to fit within that window while preserving
 conversational coherence. It is driven by two composable abstractions: **triggers** (when

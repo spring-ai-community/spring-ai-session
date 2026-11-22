@@ -1,11 +1,17 @@
 # Migration Guide
 
+!!! warning "This project moved into Spring AI"
+    The repository will be archived on December 1, 2026. Version 0.10.0 is the last release.
+
+    - **In Spring AI 2.1:** [Session API](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html).
+    - **In the session extensions:** [turn status, tool confirmation that survives a restart and more session stores](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/). Spring AI does not have these.
+
 ## Moving to Spring AI 2.1
 
 The session is part of Spring AI since 2.1.0.
 This project ends with 0.10.0: there is no 0.11 of its artifacts, and it gets no further fixes.
 
-- **What moved.** The core, the JDBC store, the `ChatClient` advisors, compaction and the recall tool are now in Spring AI. See the [Spring AI session reference](https://docs.spring.io/spring-ai/reference/api/session.html).
+- **What moved.** The core, the JDBC store, the `ChatClient` advisors, compaction and the recall tool are now in Spring AI. See the [Spring AI session reference](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html).
 - **What stays the same.** The Java packages are still `org.springframework.ai.session`, so most imports do not change. The configuration properties keep their names.
 - **What changed.** The design changed in the places this section lists: who owns a session, the advisors, compaction, text search, and the JDBC schema.
 - **What Spring AI does not have.** Turn status, tool confirmation that survives a restart, and more session stores are in [spring-ai-session-extensions](https://github.com/spring-ai-community/spring-ai-session-extensions).
@@ -101,7 +107,7 @@ What else changed on the advisors:
 | `EVENT_FILTER_CONTEXT_KEY` has the value `"chat_memory_event_filter_id"` | the value is `"chat_memory_event_filter"`; use the constant |
 | `SESSION_ID_CONTEXT_KEY` | unchanged; `SessionAdvisors.session(sessionId)` sets it |
 
-See [ChatClient Integration](https://docs.spring.io/spring-ai/reference/api/session/chat-client.html).
+See [ChatClient Integration](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/chat-client.html).
 
 ### Breaking: one compaction strategy with a window
 
@@ -135,7 +141,7 @@ In Spring AI 2.1 a compaction changes no event. It appends one event of type `CO
 `EventFilter.all()` still returns the whole log, the covered events included.
 The log now also holds events that carry no message, the boundary for example. Check `event.hasMessage()` before `event.getMessage()` when you read with `EventFilter.all()`.
 
-See [Compaction](https://docs.spring.io/spring-ai/reference/api/session/compaction.html).
+See [Compaction](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/compaction.html).
 
 ### Breaking: text search moved out of `EventFilter`
 
@@ -152,7 +158,7 @@ See [Compaction](https://docs.spring.io/spring-ai/reference/api/session/compacti
 
 `EventFilter` gains `eventTypes(..)`, to read events of other types than messages.
 
-See [Event Filter](https://docs.spring.io/spring-ai/reference/api/session/event-filter.html).
+See [Event Filter](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/event-filter.html).
 
 ### Breaking: the recall tools
 
@@ -164,7 +170,7 @@ See [Event Filter](https://docs.spring.io/spring-ai/reference/api/session/event-
 The tool still reads the session id from the tool context.
 `SessionAdvisors.Builder.sessionIdInToolContext(true)` now puts it there for you.
 
-See [Recall](https://docs.spring.io/spring-ai/reference/api/session/recall.html).
+See [Recall](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/recall.html).
 
 ### Configuration
 
@@ -207,7 +213,7 @@ You have two ways:
     - One `SessionEvent` for each row of `AI_SESSION_EVENT`, in `seq` order, with the same id and timestamp. Rebuild the message from `message_type`, `message_content` and `message_data`. For a row with `synthetic` set, put `SessionEvent.METADATA_SYNTHETIC` with `true` into the event's metadata.
     - For a session that has archived events, append one `COMPACTION` event at the end. Build its payload with `CompactionBoundary`, and name the events that were not archived, in log order. Without it, the first prompt after the move holds the whole history.
 
-See [JDBC Repository](https://docs.spring.io/spring-ai/reference/api/session/jdbc.html).
+See [JDBC Repository](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/stores/session-jdbc.html).
 
 ### Custom implementers
 
@@ -222,7 +228,7 @@ See [JDBC Repository](https://docs.spring.io/spring-ai/reference/api/session/jdb
 
 The contract tests moved to `org.springframework.ai:spring-ai-test`, as `org.springframework.ai.test.session.AbstractSessionRepositoryContractTests`.
 A store that carries its own event types, or reads events by type, needs nothing more: `EventType` is open, and `EventFilter.eventTypes(..)` selects by it.
-See [Extension Points](https://docs.spring.io/spring-ai/reference/api/session/extending.html).
+See [Extension Points](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/extending.html).
 
 **`CompactionStrategy`**
 
