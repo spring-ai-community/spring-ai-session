@@ -83,6 +83,18 @@
     </div>
     <div data-md-component="announce">
       
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  This project moved into Spring AI 2.1, and its repository will be archived on December 1, 2026.
+  Use the <a href="https://docs.spring.io/spring-ai/reference/api/session.html">session in Spring AI</a>,
+  and see the <a href="migration/#moving-to-spring-ai-21">migration guide</a>.
+
+          </div>
+          
+        </aside>
+      
     </div>
     
       <div data-md-color-scheme="default" data-md-component="outdated" hidden>
@@ -1189,6 +1201,16 @@
 
 
 <h1 id="spring-ai-session">Spring AI Session<a class="headerlink" href="#spring-ai-session" title="Permanent link">&para;</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">This project moved into Spring AI</p>
+<p>The session is part of Spring AI since 2.1.0, and this project's repository will be archived on December 1, 2026.</p>
+<ul>
+<li><strong>New applications:</strong> use the <a href="https://docs.spring.io/spring-ai/reference/api/session.html">session in Spring AI</a>.</li>
+<li><strong>Applications on 0.10.0:</strong> follow the <a href="migration/#moving-to-spring-ai-21">migration guide</a>.</li>
+<li><strong>Features Spring AI does not have:</strong> turn status, tool confirmation that survives a restart, and more session stores are in <a href="https://github.com/spring-ai-community/spring-ai-session-extensions">spring-ai-session-extensions</a>.</li>
+</ul>
+<p>Version 0.10.0 is the last release. It gets no further fixes, and there is no 0.11 of these artifacts. These pages describe 0.10.0.</p>
+</div>
 <p><strong>Spring AI Session</strong> is a structured, event-sourced conversation memory layer for
 <a href="https://docs.spring.io/spring-ai/reference/">Spring AI</a> applications.</p>
 <p>Most AI frameworks store conversation history as a flat list of messages. As sessions grow
