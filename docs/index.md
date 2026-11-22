@@ -1,5 +1,14 @@
 # Spring AI Session
 
+!!! warning "This project moved into Spring AI"
+    The session is part of Spring AI since 2.1.0, and this project's repository will be archived on December 1, 2026.
+
+    - **New applications:** use the [session in Spring AI](https://docs.spring.io/spring-ai/reference/api/session.html).
+    - **Applications on 0.10.0:** follow the [migration guide](migration.md#moving-to-spring-ai-21).
+    - **Features Spring AI does not have:** turn status, tool confirmation that survives a restart, and more session stores are in [spring-ai-session-extensions](https://github.com/spring-ai-community/spring-ai-session-extensions).
+
+    Version 0.10.0 is the last release. It gets no further fixes, and there is no 0.11 of these artifacts. These pages describe 0.10.0.
+
 **Spring AI Session** is a structured, event-sourced conversation memory layer for
 [Spring AI](https://docs.spring.io/spring-ai/reference/) applications.
 

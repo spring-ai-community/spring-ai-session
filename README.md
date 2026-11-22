@@ -1,5 +1,14 @@
 # Spring AI Session
 
+> [!IMPORTANT]
+> **This project moved into Spring AI.** The session is part of Spring AI since 2.1.0, and this repository will be archived on December 1, 2026.
+>
+> - **New applications:** use the [session in Spring AI](https://docs.spring.io/spring-ai/reference/api/session.html).
+> - **Applications on 0.10.0:** follow the [migration guide](docs/migration.md#moving-to-spring-ai-21).
+> - **Features Spring AI does not have:** turn status, tool confirmation that survives a restart, and more session stores are in [spring-ai-session-extensions](https://github.com/spring-ai-community/spring-ai-session-extensions).
+>
+> Version 0.10.0 is the last release. It gets no further fixes, and there is no 0.11 of these artifacts. The rest of this page describes 0.10.0.
+
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Java Version](https://img.shields.io/badge/Java-17%2B-orange)](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 [![Spring AI Session](https://img.shields.io/maven-central/v/org.springaicommunity/spring-ai-session-bom?label=Maven%20Central)](https://central.sonatype.com/artifact/org.springaicommunity/spring-ai-session-bom)
@@ -124,4 +133,5 @@ Apache License 2.0
 
 ## Contributing
 
-Contributions are welcome! Please open an issue or submit a pull request.
+This repository takes no new contributions.
+Send changes to the session itself to [Spring AI](https://github.com/spring-projects/spring-ai), and add-ons such as new session stores to [spring-ai-session-extensions](https://github.com/spring-ai-community/spring-ai-session-extensions).
