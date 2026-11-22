@@ -88,7 +88,7 @@
             
             
   This project moved into Spring AI 2.1, and its repository will be archived on December 1, 2026.
-  Use the <a href="https://docs.spring.io/spring-ai/reference/api/session.html">session in Spring AI</a>,
+  Use the <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html">session in Spring AI</a>,
   and see the <a href="./#moving-to-spring-ai-21">migration guide</a>.
 
           </div>
@@ -2263,11 +2263,19 @@
 
 
 <h1 id="migration-guide">Migration Guide<a class="headerlink" href="#migration-guide" title="Permanent link">&para;</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">This project moved into Spring AI</p>
+<p>The repository will be archived on December 1, 2026. Version 0.10.0 is the last release.</p>
+<ul>
+<li><strong>In Spring AI 2.1:</strong> <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html">Session API</a>.</li>
+<li><strong>In the session extensions:</strong> <a href="https://spring-ai-community.github.io/spring-ai-session-extensions/latest/">turn status, tool confirmation that survives a restart and more session stores</a>. Spring AI does not have these.</li>
+</ul>
+</div>
 <h2 id="moving-to-spring-ai-21">Moving to Spring AI 2.1<a class="headerlink" href="#moving-to-spring-ai-21" title="Permanent link">&para;</a></h2>
 <p>The session is part of Spring AI since 2.1.0.
 This project ends with 0.10.0: there is no 0.11 of its artifacts, and it gets no further fixes.</p>
 <ul>
-<li><strong>What moved.</strong> The core, the JDBC store, the <code>ChatClient</code> advisors, compaction and the recall tool are now in Spring AI. See the <a href="https://docs.spring.io/spring-ai/reference/api/session.html">Spring AI session reference</a>.</li>
+<li><strong>What moved.</strong> The core, the JDBC store, the <code>ChatClient</code> advisors, compaction and the recall tool are now in Spring AI. See the <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html">Spring AI session reference</a>.</li>
 <li><strong>What stays the same.</strong> The Java packages are still <code>org.springframework.ai.session</code>, so most imports do not change. The configuration properties keep their names.</li>
 <li><strong>What changed.</strong> The design changed in the places this section lists: who owns a session, the advisors, compaction, text search, and the JDBC schema.</li>
 <li><strong>What Spring AI does not have.</strong> Turn status, tool confirmation that survives a restart, and more session stores are in <a href="https://github.com/spring-ai-community/spring-ai-session-extensions">spring-ai-session-extensions</a>.</li>
@@ -2422,7 +2430,7 @@ Remove the import of <code>spring-ai-session-bom</code>: the versions now come f
 </tr>
 </tbody>
 </table>
-<p>See <a href="https://docs.spring.io/spring-ai/reference/api/session/chat-client.html">ChatClient Integration</a>.</p>
+<p>See <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/chat-client.html">ChatClient Integration</a>.</p>
 <h3 id="breaking-one-compaction-strategy-with-a-window">Breaking: one compaction strategy with a window<a class="headerlink" href="#breaking-one-compaction-strategy-with-a-window" title="Permanent link">&para;</a></h3>
 <p>The four strategies are one class now, <code>WindowCompactionStrategy</code>, with a window and an optional summarizer.</p>
 <table>
@@ -2486,7 +2494,7 @@ In Spring AI 2.1 a compaction changes no event. It appends one event of type <co
 </table>
 <p><code>EventFilter.all()</code> still returns the whole log, the covered events included.
 The log now also holds events that carry no message, the boundary for example. Check <code>event.hasMessage()</code> before <code>event.getMessage()</code> when you read with <code>EventFilter.all()</code>.</p>
-<p>See <a href="https://docs.spring.io/spring-ai/reference/api/session/compaction.html">Compaction</a>.</p>
+<p>See <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/compaction.html">Compaction</a>.</p>
 <h3 id="breaking-text-search-moved-out-of-eventfilter">Breaking: text search moved out of <code>EventFilter</code><a class="headerlink" href="#breaking-text-search-moved-out-of-eventfilter" title="Permanent link">&para;</a></h3>
 <p><code>EventFilter</code> now selects events for a prompt and nothing else. Searching the text is a query of its own.</p>
 <table>
@@ -2524,7 +2532,7 @@ The log now also holds events that carry no message, the boundary for example. C
 </tbody>
 </table>
 <p><code>EventFilter</code> gains <code>eventTypes(..)</code>, to read events of other types than messages.</p>
-<p>See <a href="https://docs.spring.io/spring-ai/reference/api/session/event-filter.html">Event Filter</a>.</p>
+<p>See <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/event-filter.html">Event Filter</a>.</p>
 <h3 id="breaking-the-recall-tools">Breaking: the recall tools<a class="headerlink" href="#breaking-the-recall-tools" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -2546,7 +2554,7 @@ The log now also holds events that carry no message, the boundary for example. C
 </table>
 <p>The tool still reads the session id from the tool context.
 <code>SessionAdvisors.Builder.sessionIdInToolContext(true)</code> now puts it there for you.</p>
-<p>See <a href="https://docs.spring.io/spring-ai/reference/api/session/recall.html">Recall</a>.</p>
+<p>See <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/recall.html">Recall</a>.</p>
 <h3 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">&para;</a></h3>
 <p>The properties keep their names: <code>spring.ai.session.time-to-live</code>, <code>spring.ai.session.allow-system-messages</code>, and the <code>spring.ai.session.repository.jdbc.*</code> properties.
 <code>spring.ai.session.repository.jdbc.indexed-attributes</code> is new.</p>
@@ -2639,7 +2647,7 @@ You have two ways:</p>
 </ul>
 </li>
 </ul>
-<p>See <a href="https://docs.spring.io/spring-ai/reference/api/session/jdbc.html">JDBC Repository</a>.</p>
+<p>See <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/stores/session-jdbc.html">JDBC Repository</a>.</p>
 <h3 id="custom-implementers">Custom implementers<a class="headerlink" href="#custom-implementers" title="Permanent link">&para;</a></h3>
 <p><strong><code>SessionRepository</code></strong></p>
 <table>
@@ -2670,7 +2678,7 @@ You have two ways:</p>
 </table>
 <p>The contract tests moved to <code>org.springframework.ai:spring-ai-test</code>, as <code>org.springframework.ai.test.session.AbstractSessionRepositoryContractTests</code>.
 A store that carries its own event types, or reads events by type, needs nothing more: <code>EventType</code> is open, and <code>EventFilter.eventTypes(..)</code> selects by it.
-See <a href="https://docs.spring.io/spring-ai/reference/api/session/extending.html">Extension Points</a>.</p>
+See <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/extending.html">Extension Points</a>.</p>
 <p><strong><code>CompactionStrategy</code></strong></p>
 <p>The interface is the same, but the result changed.
 A strategy no longer returns the new log. It returns what it covers, pins and preserves, and the summary messages, and the service writes the boundary.

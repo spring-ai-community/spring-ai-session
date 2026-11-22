@@ -90,7 +90,7 @@
             
             
   This project moved into Spring AI 2.1, and its repository will be archived on December 1, 2026.
-  Use the <a href="https://docs.spring.io/spring-ai/reference/api/session.html">session in Spring AI</a>,
+  Use the <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html">session in Spring AI</a>,
   and see the <a href="../../migration/#moving-to-spring-ai-21">migration guide</a>.
 
           </div>
@@ -1316,6 +1316,14 @@
 
 
 <h1 id="cross-session-recall">Cross-Session Recall<a class="headerlink" href="#cross-session-recall" title="Permanent link">&para;</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">This project moved into Spring AI</p>
+<p>This page describes version 0.10.0, the last release. The repository will be archived on December 1, 2026.</p>
+<ul>
+<li><strong>In Spring AI 2.1:</strong> <code>CrossSessionRecallTools</code> and the <code>cross_session_search</code> tool are removed, with no replacement. <a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/recall.html">Recall</a> searches one session.</li>
+<li><strong>What changed:</strong> <a href="../../migration/#breaking-the-recall-tools">the recall tools</a> in the migration guide.</li>
+</ul>
+</div>
 <p><code>CrossSessionRecallTools</code> searches <strong>every session belonging to one user</strong>, not just the
 session the current request is scoped to. It exists for background/maintenance agents —
 the motivating case is a memory-consolidation agent that periodically mines a user's full
